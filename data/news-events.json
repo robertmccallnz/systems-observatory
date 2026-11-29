@@ -1,7 +1,27 @@
 [
   {
-    "headline": "Motorbike rider left with serious injuries after Canterbury crash",
-    "url": "https://www.rnz.co.nz/news/regional/2854698/motorbike-rider-left-with-serious-injuries-after-canterbury-crash",
+    "headline": "How world media reacted to All Blacks victory against England",
+    "url": "https://www.rnz.co.nz/news/sport/2867908/how-world-media-reacted-to-all-blacks-victory-against-england",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-11-29",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Motorcyclist critically injured near Mosgiel as spate of weekend crashes continues",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/2868371/motorcyclist-critically-injured-near-mosgiel-as-spate-of-weekend-crashes-continues",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-11-29",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Western parts of the South Island face wet start to the week as warnings issued",
+    "url": "https://www.rnz.co.nz/news/weather/2868078/western-parts-of-the-south-island-face-wet-start-to-the-week-as-warnings-issued",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -10,8 +30,8 @@
     "auto": true
   },
   {
-    "headline": "The British are in a sex slump – is this the case for New Zealand?",
-    "url": "https://www.rnz.co.nz/life/relationships/love-and-sex/the-british-are-having-less-sex-is-this-the-case-for-new-zealanders",
+    "headline": "Disputes Tribunal hears claim over crew response to unruly passengers on 15-hour flight",
+    "url": "https://www.rnz.co.nz/news/business/2868325/disputes-tribunal-hears-claim-over-crew-response-to-unruly-passengers-on-15-hour-flight",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -20,8 +40,8 @@
     "auto": true
   },
   {
-    "headline": "Confidence and supply most sensible course for Opportunity, says former United Future leader Peter Dunne",
-    "url": "https://www.rnz.co.nz/news/political/2854273/confidence-and-supply-most-sensible-course-for-opportunity-says-former-united-future-leader-peter-dunne",
+    "headline": "Former Opportunity leaders call for party to retain its independence in coalition talks",
+    "url": "https://www.rnz.co.nz/news/politics_election-2026/2868240/former-opportunity-leaders-call-for-party-to-retain-its-independence-in-coalition-talks",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -30,8 +50,8 @@
     "auto": true
   },
   {
-    "headline": "Election result raises questions about fairness of electoral process, political scientist says",
-    "url": "https://www.rnz.co.nz/news/political/2853956/election-result-raises-questions-about-fairness-of-electoral-process-political-scientist-says",
+    "headline": "Two kiwi drown in search for water as El Niño brings dry weather to Northland",
+    "url": "https://www.rnz.co.nz/news/environment/2867799/two-kiwi-drown-in-search-for-water-as-el-nino-brings-dry-weather-to-northland",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -40,8 +60,8 @@
     "auto": true
   },
   {
-    "headline": "Country Life: Young livestock auctioneers put their voices to the test",
-    "url": "https://www.rnz.co.nz/news/country/2853875/country-life-young-livestock-auctioneers-put-their-voices-to-the-test",
+    "headline": "Aucklanders charged full price bus fare instead of Santa Parade discount after tech issue",
+    "url": "https://www.rnz.co.nz/news/community/2868065/aucklanders-charged-full-price-bus-fare-instead-of-santa-parade-discount-after-tech-issue",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -50,8 +70,8 @@
     "auto": true
   },
   {
-    "headline": "Barbara's barbs: 85yo takes scissors to vape advertising",
-    "url": "https://www.rnz.co.nz/news/health/2853478/barbara-s-barbs-85yo-takes-scissors-to-vape-advertising",
+    "headline": "Surf Life Saving issues warning after 15 people rescued within 24 hours",
+    "url": "https://www.rnz.co.nz/news/community/2868049/surf-life-saving-issues-warning-after-15-people-rescued-within-24-hours",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -60,8 +80,8 @@
     "auto": true
   },
   {
-    "headline": "'How's that for culture, baby?': The bigger conversation about culture in sport",
-    "url": "https://www.rnz.co.nz/news/te-manu-korihi/2853175/how-s-that-for-culture-baby-the-bigger-conversation-about-culture-in-sport",
+    "headline": "Live: Black Caps v India - second test, day three",
+    "url": "https://www.rnz.co.nz/news/sport/2867755/live-black-caps-v-india-second-test-day-three",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -70,32 +90,12 @@
     "auto": true
   },
   {
-    "headline": "Amount of wasterwater overflow not known after issue at Wellington treatment plant",
-    "url": "https://www.rnz.co.nz/news/regional/2851458/amount-of-wasterwater-overflow-not-known-after-issue-at-wellington-treatment-plant",
+    "headline": "Hipkins shelved resignation after last-minute intervention by MPs",
+    "url": "https://www.rnz.co.nz/news/political/2867836/hipkins-shelved-resignation-after-last-minute-intervention-by-mps",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
     "date": "2026-11-28",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Economy will be largely unaffected by coalition negotiations - economist",
-    "url": "https://www.rnz.co.nz/news/business/2852838/economy-will-be-largely-unaffected-by-coalition-negotiations-economist",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-11-27",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "'Not something I would do' - Green Party speaks to new MP Tania Waikato about social media post",
-    "url": "https://www.rnz.co.nz/news/political/2852605/not-something-i-would-do-green-party-speaks-to-new-mp-tania-waikato-about-social-media-post",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-11-27",
     "source": "RNZ",
     "auto": true
   }
