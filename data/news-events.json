@@ -1,101 +1,101 @@
 [
   {
-    "headline": "PNG MPs reject ratification of Bougainville independence vote",
-    "url": "https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote",
-    "tier": "6-info",
+    "headline": "MBIE abandons AI policy in same month AI expansion recommended",
+    "url": "https://www.rnz.co.nz/news/political/2985040/mbie-abandons-ai-policy-in-same-month-ai-expansion-recommended",
+    "tier": "5-rules",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Person missing in Maungatūroto pine forest fire found",
-    "url": "https://www.rnz.co.nz/news/emergencies_local/2958410/person-missing-in-maungaturoto-pine-forest-fire-found",
+    "headline": "Why Māori word 'kaitiakitanga' captured the world’s attention",
+    "url": "https://www.rnz.co.nz/news/te-manu-korihi/2987364/why-maori-word-kaitiakitanga-captured-the-world-s-attention",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Recall ordered for 'repugnant' mānuka honey tampering",
-    "url": "https://www.rnz.co.nz/news/health/2960636/recall-ordered-for-repugnant-manuka-honey-tampering",
+    "headline": "Land rescue underway after crash in rural Auckland",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/2989155/land-rescue-underway-after-crash-in-rural-auckland",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Company behind Wānaka sewage sludge disposal questions review",
-    "url": "https://www.rnz.co.nz/news/environment/2956297/company-behind-wanaka-sewage-sludge-disposal-questions-review",
+    "headline": "'Unauthorised access': NZ Herald owner NZME hit in cyber attack",
+    "url": "https://www.rnz.co.nz/news/media-technology/2988744/unauthorised-access-nz-herald-owner-nzme-hit-in-cyber-attack",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-03",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Taxi driver loses temper after $22.10 fare questioned",
+    "url": "https://www.rnz.co.nz/news/business/2985050/taxi-driver-loses-temper-after-22-point-10-fare-questioned",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-03",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Don't believe the hype about 'raw milk'",
+    "url": "https://www.rnz.co.nz/life/wellbeing/don-t-believe-the-hype-about-raw-milk-on-social-media",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-03",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "The secret life of coalition talks",
+    "url": "https://www.rnz.co.nz/news/politics_election-2026/2983894/the-secret-life-of-coalition-talks",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-03",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Rapper Macklemore announces three New Zealand shows",
+    "url": "https://www.rnz.co.nz/life/music/macklemore-will-visit-new-zealand-next-year",
+    "tier": "5-rules",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-03",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "'Business as usual' but poultry industry remains alert amid heightened bird flu risk",
+    "url": "https://www.rnz.co.nz/news/country/2987294/business-as-usual-but-poultry-industry-remains-alert-amid-heightened-bird-flu-risk",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-03",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "ACC admits half of AI-flagged minor injury claims have gone on to be ‘ceased’",
+    "url": "https://www.rnz.co.nz/news/health/2983893/acc-admits-half-of-ai-flagged-minor-injury-claims-have-gone-on-to-be-ceased",
     "tier": "8-neg-loops",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-02",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "South Auckland local boards consider closing libraries or hiking rates to save costs",
-    "url": "https://www.rnz.co.nz/news/community/2958356/south-auckland-local-boards-consider-closing-libraries-or-hiking-rates-to-save-costs",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-02",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Powerful storm hits Southern California, spawning widespread flash floods",
-    "url": "https://www.rnz.co.nz/news/world/2958393/powerful-storm-hits-southern-california-spawning-widespread-flash-floods",
-    "tier": "10-flows",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-02",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "MFAT hit by cyber attack",
-    "url": "https://www.rnz.co.nz/news/political/2957174/mfat-hit-by-cyber-attack",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-02",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Teen e-scooter injuries quadruple amid call for compulsory helmets",
-    "url": "https://www.rnz.co.nz/news/health/2947860/teen-e-scooter-injuries-quadruple-amid-call-for-compulsory-helmets",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-02",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Nelson City Council establishes Relationship Oversight Committee",
-    "url": "https://www.rnz.co.nz/news/community/2957600/nelson-city-council-establishes-relationship-oversight-committee",
-    "tier": "8-neg-loops",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-02",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Burn-off closes state highway in upper South Island",
-    "url": "https://www.rnz.co.nz/news/emergencies_local/2957563/burn-off-closes-state-highway-in-upper-south-island",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source": "RNZ",
     "auto": true
   }
