@@ -1,61 +1,41 @@
 [
   {
-    "headline": "Man on hunger strike in Auckland prison",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3027014/man-on-hunger-strike-in-auckland-prison",
+    "headline": "All Black Jordie Barrett takes top honour in NZ Rugby Awards",
+    "url": "https://www.rnz.co.nz/news/sport/3038946/all-black-jordie-barrett-takes-top-honour-in-nz-rugby-awards",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "New variant puts NZ on course for 10th wave of Covid-19",
-    "url": "https://www.rnz.co.nz/news/health/3027233/new-variant-puts-nz-on-course-for-10th-wave-of-covid-19",
+    "headline": "Missing Greytown man found safe and well",
+    "url": "https://www.rnz.co.nz/news/community/3038583/missing-greytown-man-found-safe-and-well",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Mount Maunganui landslide: Deaths, delayed investigations and the debate around reopening",
-    "url": "https://www.rnz.co.nz/news/emergencies_local/3027043/mount-maunganui-landslide-deaths-delayed-investigations-and-the-debate-around-reopening",
+    "headline": "Three people injured, one critically, after Auckland street fight stabbing",
+    "url": "https://www.rnz.co.nz/news/regional/3038648/three-people-injured-one-critically-after-auckland-street-fight-stabbing",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "MetService steps up weather alerts and warns of more to come",
-    "url": "https://www.rnz.co.nz/news/weather/3026772/metservice-steps-up-weather-alerts-and-warns-of-more-to-come",
+    "headline": "Immigration NZ reduces 'unacceptable risk' to integrity of golden visa rules",
+    "url": "https://www.rnz.co.nz/news/political/3038753/immigration-nz-reduces-unacceptable-risk-to-integrity-of-golden-visa-rules",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-04",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Death toll from Papua unrest reaches 62, amid 'pattern of suppression'",
-    "url": "https://www.rnz.co.nz/news/pacific/3025466/death-toll-from-papua-unrest-reaches-62-amid-pattern-of-suppression",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-04",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Country Life: Grounded - from aviation to a Bay of Plenty orchard",
-    "url": "https://www.rnz.co.nz/news/country/3023126/country-life-grounded-from-aviation-to-a-bay-of-plenty-orchard",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "source": "RNZ",
     "auto": true
   },
@@ -65,37 +45,57 @@
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Country Life: Sparks fly at national farrier finals",
-    "url": "https://www.rnz.co.nz/news/country/3023127/country-life-sparks-fly-at-national-farrier-finals",
+    "headline": "Kiwi Israel Adesanya slumps to fifth-straight defeat at UFC Fight Night 295 Saudi Arabia",
+    "url": "https://www.rnz.co.nz/news/sport/3033195/kiwi-israel-adesanya-slumps-to-fifth-straight-defeat-at-ufc-fight-night-295-saudi-arabia",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Labour's post-mortem needs to look beyond its navel",
-    "url": "https://www.rnz.co.nz/news/politics_election-2026/3020236/labour-s-post-mortem-needs-to-look-beyond-its-navel",
-    "tier": "1-transcend",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-04",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Smoke from lithium battery sets off alarm at Selwyn commercial site",
-    "url": "https://www.rnz.co.nz/news/regional/3022169/smoke-from-lithium-battery-sets-off-alarm-at-selwyn-commercial-site",
+    "headline": "What happens to excess solar power credits? Ask Susan",
+    "url": "https://www.rnz.co.nz/news/personal-finance/3038468/what-happens-to-excess-solar-power-credits-ask-susan",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Why did a Christchurch property manager refer a landlord to an obscure power company?",
+    "url": "https://www.rnz.co.nz/news/business/3038330/why-did-a-christchurch-property-manager-refer-a-landlord-to-an-obscure-power-company",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-05",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Part of SH1 in Northland closed following crash",
+    "url": "https://www.rnz.co.nz/news/regional/3038292/part-of-sh1-in-northland-closed-following-crash",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-05",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Arrest made after fire in Kāinga Ora high-rise",
+    "url": "https://www.rnz.co.nz/news/regional/3037444/arrest-made-after-fire-in-kainga-ora-high-rise",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-05",
     "source": "RNZ",
     "auto": true
   }
