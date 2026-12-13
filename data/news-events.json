@@ -1,7 +1,77 @@
 [
   {
-    "headline": "Firefighters battling three blazes in Havelock North",
-    "url": "https://www.rnz.co.nz/news/emergencies_local/3181859/firefighters-battling-three-blazes-in-havelock-north",
+    "headline": "Three people found dead after house fire in Hamilton",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3188900/three-people-found-dead-after-house-fire-in-hamilton",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-13",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3189556/lower-hutt-homes-evacuated-as-fire-fighters-battle-large-vegetation-fire",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-13",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Bike rider dies after crash at Manfeild Stadium in Manawatū",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3189127/bike-rider-dies-after-crash-at-manfeild-stadium-in-manawatu",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-13",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Too hot, too damp, too cold - summer's 'triple burden' afflicting low-income households",
+    "url": "https://www.rnz.co.nz/news/environment/3189388/too-hot-too-damp-too-cold-summer-s-triple-burden-afflicting-low-income-households",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-13",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "National Erebus memorial unveiled in Christchurch",
+    "url": "https://www.rnz.co.nz/news/community/3188782/national-erebus-memorial-unveiled-in-christchurch",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-13",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Flyer holds on through Qantas complaint turbulence to get her money back",
+    "url": "https://www.rnz.co.nz/news/business/3188935/flyer-holds-on-through-qantas-complaint-turbulence-to-get-her-money-back",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-13",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Milford vs Simplicity KiwiSaver battle continues",
+    "url": "https://www.rnz.co.nz/news/business/3188891/milford-vs-simplicity-kiwisaver-battle-continues",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-13",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "How our knowledge of Antarctica could help future missions to Mars",
+    "url": "https://www.rnz.co.nz/news/environment/3188808/how-our-knowledge-of-antarctica-could-help-future-missions-to-mars",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -10,8 +80,8 @@
     "auto": true
   },
   {
-    "headline": "One person dead after crash in Paeroa",
-    "url": "https://www.rnz.co.nz/news/emergencies_local/3183450/one-person-dead-after-crash-in-paeroa",
+    "headline": "Tenancy Tribunal finds landlord Donna Miers altered documents and calls for further investigation",
+    "url": "https://www.rnz.co.nz/news/business/3188766/tenancy-tribunal-finds-landlord-donna-miers-altered-documents-and-calls-for-further-investigation",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -20,78 +90,8 @@
     "auto": true
   },
   {
-    "headline": "Secret Santa: the best gifts to buy, according to economics",
-    "url": "https://www.rnz.co.nz/life/Christmas/secret-santa-the-best-gifts-to-buy-according-to-economics",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-12",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Rare taxidermied huia sells for $80,000",
-    "url": "https://www.rnz.co.nz/life/culture/rare-taxidermied-huia-sells-for-usd80-000",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-12",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Southlanders urged to be careful around rivers and waterways",
-    "url": "https://www.rnz.co.nz/news/weather/3174277/southlanders-urged-to-be-careful-around-rivers-and-waterways",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-12",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Boxing: Joshua outpoints Fury in heavyweight Battle of Britain",
-    "url": "https://www.rnz.co.nz/news/sport/3182421/boxing-joshua-outpoints-fury-in-heavyweight-battle-of-britain",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-12",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3179766/moroccan-national-arrested-in-relation-to-managemyhealth-cyber-attack",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-12",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Third Tropical Cyclone forms in South Pacific",
-    "url": "https://www.rnz.co.nz/news/pacific/3182119/third-tropical-cyclone-forms-in-south-pacific",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-12",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Former Levain Artisan Bakery employee awarded $10,000 for being ‘unjustifiably disadvantaged’",
-    "url": "https://www.rnz.co.nz/news/business/3181758/former-levain-artisan-bakery-employee-awarded-10-000-for-being-unjustifiably-disadvantaged",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-12",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Falling oil prices signal relief for Christmas holiday roadie",
-    "url": "https://www.rnz.co.nz/news/business/3180551/falling-oil-prices-signal-relief-for-christmas-holiday-roadie",
+    "headline": "Cuffs come off, as space weapons fire and satellites chase",
+    "url": "https://www.rnz.co.nz/news/political/3188726/cuffs-come-off-as-space-weapons-fire-and-satellites-chase",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
