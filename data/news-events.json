@@ -1,7 +1,7 @@
 [
   {
-    "headline": "GDP up 0.3% in September quarter - lower than expected",
-    "url": "https://www.rnz.co.nz/news/business/3247387/gdp-up-0-point-3-percent-in-september-quarter-lower-than-expected",
+    "headline": "Consumer confidence slips heading into Christmas",
+    "url": "https://www.rnz.co.nz/news/business/3265967/consumer-confidence-slips-heading-into-christmas",
     "tier": "12-parameters",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -10,18 +10,8 @@
     "auto": true
   },
   {
-    "headline": "Inside the secret Pike River mission to arrest a man overseas",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3249633/inside-the-secret-pike-river-mission-to-arrest-a-man-overseas",
-    "tier": "3-goals",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Ikea delivery delays could leave some customers waiting until after Christmas",
-    "url": "https://www.rnz.co.nz/news/personal-finance/3249614/ikea-delivery-delays-could-leave-some-customers-waiting-until-after-christmas",
+    "headline": "Custodial remand inhumane and unjust, Waitangi Tribunal says",
+    "url": "https://www.rnz.co.nz/news/crime-and-justice/3265777/custodial-remand-inhumane-and-unjust-waitangi-tribunal-says",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -30,8 +20,8 @@
     "auto": true
   },
   {
-    "headline": "Golfer Ryan Fox awarded prestigious Lonsdale Cup for 2026",
-    "url": "https://www.rnz.co.nz/news/sport/3249556/golfer-ryan-fox-awarded-prestigious-lonsdale-cup-for-2026",
+    "headline": "Motorcyclist dies six days after Wellington crash",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3265778/motorcyclist-dies-six-days-after-wellington-crash",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -40,18 +30,8 @@
     "auto": true
   },
   {
-    "headline": "Southern Cross Rotorua Hospital strike over large increase in workload",
-    "url": "https://www.rnz.co.nz/news/health/3247332/southern-cross-rotorua-hospital-strike-over-large-increase-in-workload",
-    "tier": "1-transcend",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Live: Black Caps v Australia - second test, day one",
-    "url": "https://www.rnz.co.nz/news/sport/3249309/live-black-caps-v-australia-second-test-day-one",
+    "headline": "Coroner will not hold inquiry into homicide of Tasman apple picker - but open to it with fresh evidence",
+    "url": "https://www.rnz.co.nz/news/crime-and-justice/3265676/coroner-will-not-hold-inquiry-into-homicide-of-tasman-apple-picker-but-open-to-it-with-fresh-evidence",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -60,8 +40,8 @@
     "auto": true
   },
   {
-    "headline": "'Sincere, even sentimental' quote named best of 2026",
-    "url": "https://www.rnz.co.nz/life/people/celebrity/life-affirming-quote-named-best-of-2026",
+    "headline": "Ikea, union at standoff over bargaining",
+    "url": "https://www.rnz.co.nz/news/business/3265539/ikea-union-at-standoff-over-bargaining",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -70,8 +50,8 @@
     "auto": true
   },
   {
-    "headline": "New Zealand slides down global cybersecurity rankings",
-    "url": "https://www.rnz.co.nz/news/political/3231941/new-zealand-slides-down-global-cybersecurity-rankings",
+    "headline": "New Zealand cybersecurity breaches: Tracking the hacks",
+    "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -80,22 +60,42 @@
     "auto": true
   },
   {
-    "headline": "Body found at Auckland City hospital believed to be woman missing two weeks",
-    "url": "https://www.rnz.co.nz/news/community/3249315/body-found-at-auckland-city-hospital-believed-to-be-woman-missing-two-weeks",
+    "headline": "Hutt City Link bridge design unveiled",
+    "url": "https://www.rnz.co.nz/news/regional/3264829/hutt-city-link-bridge-design-unveiled",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Feedback sought on catch limits for southern bluefin tuna",
-    "url": "https://www.rnz.co.nz/news/science-and-technology/3249238/feedback-sought-on-catch-limits-for-southern-bluefin-tuna",
+    "headline": "Taking stock of National's promise to extend prisoner rehabilitation",
+    "url": "https://www.rnz.co.nz/news/politics_election-2026/3263397/taking-stock-of-national-s-promise-to-extend-prisoner-rehabilitation",
+    "tier": "5-rules",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-17",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Record meth haul hidden inside cosmetics shipment",
+    "url": "https://www.rnz.co.nz/news/crime-and-justice/3262996/record-meth-haul-hidden-inside-cosmetics-shipment",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Tracking the hacks: David Jones latest retailer hit as cyber attack victim list grows",
+    "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-17",
     "source": "RNZ",
     "auto": true
   }
