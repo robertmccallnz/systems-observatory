@@ -1,21 +1,71 @@
 [
   {
-    "headline": "New Zealand cybersecurity breaches: Tracking the hacks",
-    "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-    "tier": "6-info",
+    "headline": "GDP up 0.3% in September quarter - lower than expected",
+    "url": "https://www.rnz.co.nz/news/business/3247387/gdp-up-0-point-3-percent-in-september-quarter-lower-than-expected",
+    "tier": "12-parameters",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Mitchell rejects warnings New Zealand not well prepared for cybersecurity attacks",
-    "url": "https://www.rnz.co.nz/news/political/3228247/mitchell-rejects-warnings-new-zealand-not-well-prepared-for-cybersecurity-attacks",
+    "headline": "Inside the secret Pike River mission to arrest a man overseas",
+    "url": "https://www.rnz.co.nz/news/crime-and-justice/3249633/inside-the-secret-pike-river-mission-to-arrest-a-man-overseas",
+    "tier": "3-goals",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-17",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Ikea delivery delays could leave some customers waiting until after Christmas",
+    "url": "https://www.rnz.co.nz/news/personal-finance/3249614/ikea-delivery-delays-could-leave-some-customers-waiting-until-after-christmas",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Golfer Ryan Fox awarded prestigious Lonsdale Cup for 2026",
+    "url": "https://www.rnz.co.nz/news/sport/3249556/golfer-ryan-fox-awarded-prestigious-lonsdale-cup-for-2026",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-17",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Southern Cross Rotorua Hospital strike over large increase in workload",
+    "url": "https://www.rnz.co.nz/news/health/3247332/southern-cross-rotorua-hospital-strike-over-large-increase-in-workload",
+    "tier": "1-transcend",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-17",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Live: Black Caps v Australia - second test, day one",
+    "url": "https://www.rnz.co.nz/news/sport/3249309/live-black-caps-v-australia-second-test-day-one",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-17",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "'Sincere, even sentimental' quote named best of 2026",
+    "url": "https://www.rnz.co.nz/life/people/celebrity/life-affirming-quote-named-best-of-2026",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-17",
     "source": "RNZ",
     "auto": true
   },
@@ -25,13 +75,13 @@
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Could carrier pigeons help us through a tech outage?",
-    "url": "https://www.rnz.co.nz/life/lifestyle/pets/could-carrier-pigeons-help-us-through-a-tech-outage",
+    "headline": "Body found at Auckland City hospital believed to be woman missing two weeks",
+    "url": "https://www.rnz.co.nz/news/community/3249315/body-found-at-auckland-city-hospital-believed-to-be-woman-missing-two-weeks",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -40,58 +90,8 @@
     "auto": true
   },
   {
-    "headline": "Woolworths online shopping to remain unavailable until new year",
-    "url": "https://www.rnz.co.nz/news/business/3235771/woolworths-online-shopping-to-remain-unavailable-until-new-year",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-16",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Wellington's new 'bendy buses' to roll out on city streets early next year",
-    "url": "https://www.rnz.co.nz/news/regional/3235378/wellington-s-new-bendy-buses-to-roll-out-on-city-streets-early-next-year",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-16",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "As it happened: Police announce update on Pike River disaster investigation",
-    "url": "https://www.rnz.co.nz/news/regions_west-coast/3231787/as-it-happened-police-announce-update-on-pike-river-disaster-investigation",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-16",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "'It's not a disaster, it's not a tragedy... this is now a crime,' Pike River families say as charges laid",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3232377/it-s-not-a-disaster-it-s-not-a-tragedy-this-is-now-a-crime-pike-river-families-say-as-charges-laid",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-16",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Winston Peters stands by commitment to repeal new health and safety at work law",
-    "url": "https://www.rnz.co.nz/news/political/3232989/winston-peters-stands-by-commitment-to-repeal-new-health-and-safety-at-work-law",
-    "tier": "5-rules",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-16",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Auckland Mayor Wayne Brown apologises after journalist accuses him of threatening to kill her",
-    "url": "https://www.rnz.co.nz/news/political/3233065/auckland-mayor-wayne-brown-apologises-after-journalist-accuses-him-of-threatening-to-kill-her",
+    "headline": "Feedback sought on catch limits for southern bluefin tuna",
+    "url": "https://www.rnz.co.nz/news/science-and-technology/3249238/feedback-sought-on-catch-limits-for-southern-bluefin-tuna",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
