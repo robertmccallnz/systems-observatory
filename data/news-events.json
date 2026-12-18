@@ -1,51 +1,91 @@
 [
   {
-    "headline": "Consumer confidence slips heading into Christmas",
-    "url": "https://www.rnz.co.nz/news/business/3265967/consumer-confidence-slips-heading-into-christmas",
-    "tier": "12-parameters",
+    "headline": "Weather: Napier sizzles, showers in the deep south",
+    "url": "https://www.rnz.co.nz/news/weather/3272628/weather-napier-sizzles-showers-in-the-deep-south",
+    "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Custodial remand inhumane and unjust, Waitangi Tribunal says",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3265777/custodial-remand-inhumane-and-unjust-waitangi-tribunal-says",
+    "headline": "Man arrested after Epsom police operation",
+    "url": "https://www.rnz.co.nz/news/crime-and-justice/3270711/man-arrested-after-epsom-police-operation",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Motorcyclist dies six days after Wellington crash",
-    "url": "https://www.rnz.co.nz/news/emergencies_local/3265778/motorcyclist-dies-six-days-after-wellington-crash",
+    "headline": "Christmas dishes that are better to prep ahead",
+    "url": "https://www.rnz.co.nz/life/Christmas/christmas-dishes-that-are-better-to-prep-ahead",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Coroner will not hold inquiry into homicide of Tasman apple picker - but open to it with fresh evidence",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3265676/coroner-will-not-hold-inquiry-into-homicide-of-tasman-apple-picker-but-open-to-it-with-fresh-evidence",
+    "headline": "'Wishful thinking': Experts cast doubt on Government's push to cut reoffending",
+    "url": "https://www.rnz.co.nz/news/crime-and-justice/3269691/wishful-thinking-experts-cast-doubt-on-government-s-push-to-cut-reoffending",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Ikea, union at standoff over bargaining",
-    "url": "https://www.rnz.co.nz/news/business/3265539/ikea-union-at-standoff-over-bargaining",
+    "headline": "Country Life: Timber, trails and three generations at Summerhill",
+    "url": "https://www.rnz.co.nz/news/country/3270648/country-life-timber-trails-and-three-generations-at-summerhill",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Country Life: Rural butchers keep pace with Christmas demand",
+    "url": "https://www.rnz.co.nz/news/country/3270647/country-life-rural-butchers-keep-pace-with-christmas-demand",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-18",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Fatal motorbike crash closes part of SH26",
+    "url": "https://www.rnz.co.nz/news/regional/3270638/fatal-motorbike-crash-closes-part-of-sh26",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-18",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Man charged over Pike River 'should not be facing this alone', father of youngest victim says",
+    "url": "https://www.rnz.co.nz/news/crime-and-justice/3269271/man-charged-over-pike-river-should-not-be-facing-this-alone-father-of-youngest-victim-says",
+    "tier": "1-transcend",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-18",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Former Fiji sprinter focused on building Cook Islands' next generation of athletes",
+    "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-18",
     "source": "RNZ",
     "auto": true
   },
@@ -55,47 +95,7 @@
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Hutt City Link bridge design unveiled",
-    "url": "https://www.rnz.co.nz/news/regional/3264829/hutt-city-link-bridge-design-unveiled",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Taking stock of National's promise to extend prisoner rehabilitation",
-    "url": "https://www.rnz.co.nz/news/politics_election-2026/3263397/taking-stock-of-national-s-promise-to-extend-prisoner-rehabilitation",
-    "tier": "5-rules",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Record meth haul hidden inside cosmetics shipment",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3262996/record-meth-haul-hidden-inside-cosmetics-shipment",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Tracking the hacks: David Jones latest retailer hit as cyber attack victim list grows",
-    "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "RNZ",
     "auto": true
   }
