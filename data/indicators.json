@@ -323,12 +323,18 @@
           "date": "2026-10-28",
           "value": 2.75,
           "source": "RBNZ decisions page"
+        },
+        {
+          "period": "2026-12",
+          "date": "2026-12-09",
+          "value": 3.0,
+          "source": "RBNZ decisions page"
         }
       ],
       "latest": 3.25,
       "anomaly": false,
-      "latest_value": 2.75,
-      "updated_at": "2026-12-08T06:39:28.845708+00:00",
+      "latest_value": 3.0,
+      "updated_at": "2026-12-23T00:11:14.047485+00:00",
       "manual_last_value": true,
       "latest_period": "2026-05",
       "forward": []

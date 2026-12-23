@@ -1,7 +1,7 @@
 [
   {
-    "headline": "Police call for witnesses to aggravated burglary in Hamilton",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3314199/police-call-for-witnesses-to-aggravated-burglary-in-hamilton",
+    "headline": "'Be aware': Guidelines released on alcoholic content of Asian beverages",
+    "url": "https://www.rnz.co.nz/news/chinese_english/3318465/be-aware-guidelines-released-on-alcoholic-content-of-asian-beverages",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -10,8 +10,8 @@
     "auto": true
   },
   {
-    "headline": "Tongan man charged with murder of NZ woman who went missing",
-    "url": "https://www.rnz.co.nz/news/pacific/3314190/tongan-man-charged-with-murder-of-nz-woman-who-went-missing",
+    "headline": "New Zealand cybersecurity breaches: Tracking the hacks",
+    "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -20,8 +20,8 @@
     "auto": true
   },
   {
-    "headline": "Auckland politician defends call for 'mass swanocide' to manage influx",
-    "url": "https://www.rnz.co.nz/news/community/3313611/auckland-politician-defends-call-for-mass-swanocide-to-manage-influx",
+    "headline": "Rural insurer FMG hit by cyber attack",
+    "url": "https://www.rnz.co.nz/news/business/3318894/rural-insurer-fmg-hit-by-cyber-attack",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -30,8 +30,8 @@
     "auto": true
   },
   {
-    "headline": "Luxon says NZ has cyber threat 'gripped up' amid global attacks",
-    "url": "https://www.rnz.co.nz/news/political/3313723/luxon-says-nz-has-cyber-threat-gripped-up-amid-global-attacks",
+    "headline": "Live: Auckland Council holds extraordinary meeting on Mayor Wayne Brown's conduct",
+    "url": "https://www.rnz.co.nz/news/regions_auckland/3315086/live-auckland-council-holds-extraordinary-meeting-on-mayor-wayne-brown-s-conduct",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -40,18 +40,8 @@
     "auto": true
   },
   {
-    "headline": "New docs raise questions about Treasury's oversight of RNZ",
-    "url": "https://www.rnz.co.nz/news/business/3311534/new-docs-raise-questions-about-treasury-s-oversight-of-rnz",
-    "tier": "8-neg-loops",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-22",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Mark Mitchell named deputy leader of National Party",
-    "url": "https://www.rnz.co.nz/news/political/3313267/mark-mitchell-named-deputy-leader-of-national-party",
+    "headline": "Farmers ask for Government 'Plan B' on toxic weed",
+    "url": "https://www.rnz.co.nz/news/country/3318761/farmers-ask-for-government-plan-b-on-toxic-weed",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -60,8 +50,8 @@
     "auto": true
   },
   {
-    "headline": "'Hit the fires hard as early as possible': Lessons from wildfires",
-    "url": "https://www.rnz.co.nz/news/regional/3313843/hit-the-fires-hard-as-early-as-possible-lessons-from-wildfires",
+    "headline": "Technical issue affecting scheduled payments for Westpac customers fixed",
+    "url": "https://www.rnz.co.nz/news/business/3318472/technical-issue-affecting-scheduled-payments-for-westpac-customers-fixed",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -70,8 +60,8 @@
     "auto": true
   },
   {
-    "headline": "Manslaughter charge over fatal Kauri crash",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3312563/manslaughter-charge-over-fatal-kauri-crash",
+    "headline": "Cyclone Zita being monitored near French Polynesia",
+    "url": "https://www.rnz.co.nz/news/pacific/3318503/cyclone-zita-being-monitored-near-french-polynesia",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -80,8 +70,18 @@
     "auto": true
   },
   {
-    "headline": "As it happened: National caucus meets, Mark Mitchell elected deputy",
-    "url": "https://www.rnz.co.nz/news/political/3309282/as-it-happened-national-caucus-meets-mark-mitchell-elected-deputy",
+    "headline": "Vanuatu gets $US20 million for loss and damage; NZ$6 million for drought",
+    "url": "https://www.rnz.co.nz/news/pacific/3315837/vanuatu-gets-us20-million-for-loss-and-damage-nz-6-million-for-drought",
+    "tier": "11-buffers",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-22",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Radiology group, aged care hit by cyber attacks",
+    "url": "https://www.rnz.co.nz/news/crime-and-justice/3318287/radiology-group-aged-care-hit-by-cyber-attacks",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -90,12 +90,12 @@
     "auto": true
   },
   {
-    "headline": "Taupō board eyes ban on ballast boats from Waikato River",
-    "url": "https://www.rnz.co.nz/news/te-manu-korihi/3313262/taupo-board-eyes-ban-on-ballast-boats-from-waikato-river",
+    "headline": "Neurosurgeon worked for eight months at Wellington Hospital without practising certificate",
+    "url": "https://www.rnz.co.nz/news/health/3317873/neurosurgeon-worked-for-eight-months-at-wellington-hospital-without-practising-certificate",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "source": "RNZ",
     "auto": true
   }
