@@ -1,41 +1,51 @@
 [
   {
-    "headline": "Live: Black Caps v Australia third test, day one",
-    "url": "https://www.rnz.co.nz/news/sport/3362906/live-black-caps-v-australia-third-test-day-one",
+    "headline": "Live: Hundreds displaced, 16 homes destroyed as West Melton fire not fully contained",
+    "url": "https://www.rnz.co.nz/news/emergency/3370145/live-hundreds-displaced-16-homes-destroyed-as-west-melton-fire-not-fully-contained",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "2026 in review: Anti-Indian sentiment overshadows community success stories",
-    "url": "https://www.rnz.co.nz/news/indonz_featured/3362154/2026-in-review-anti-indian-sentiment-overshadows-community-success-stories",
-    "tier": "8-neg-loops",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-25",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "No timeframe for restoring New World, Pak'nSave sites after attempted hack",
-    "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-    "tier": "1-transcend",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-25",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "New Zealand cybersecurity breaches: Tracking the hacks",
-    "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
+    "headline": "Live: Black Caps v Australia third test, day two",
+    "url": "https://www.rnz.co.nz/news/sport/3371460/live-black-caps-v-australia-third-test-day-two",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Flights cancelled as police respond to security incident at Auckland Airport",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3370968/flights-cancelled-as-police-respond-to-security-incident-at-auckland-airport",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-26",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "79-year-old Whangārei woman found safe after missing for days",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3370580/79-year-old-whangarei-woman-found-safe-after-missing-for-days",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-26",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Which businesses did not survive 2026?",
+    "url": "https://www.rnz.co.nz/news/business/3370204/which-businesses-did-not-survive-2026",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-26",
     "source": "RNZ",
     "auto": true
   },
@@ -45,47 +55,47 @@
     "tier": "8-neg-loops",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Northern Marianas opposes proposed US Head Start immigration restrictions",
-    "url": "https://www.rnz.co.nz/news/pacific/3362521/northern-marianas-opposes-proposed-us-head-start-immigration-restrictions",
+    "headline": "What it means to be a kaitiaki: The people embodying the world's most beautiful word",
+    "url": "https://www.rnz.co.nz/news/te-manu-korihi/3354255/what-it-means-to-be-a-kaitiaki-the-people-embodying-the-world-s-most-beautiful-word",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Retailers pin year's last hopes on Boxing Day rush",
-    "url": "https://www.rnz.co.nz/news/business/3361171/retailers-pin-year-s-last-hopes-on-boxing-day-rush",
+    "headline": "West Melton fire will take 'possibly weeks' to control - Christopher Luxon",
+    "url": "https://www.rnz.co.nz/news/emergency/3361170/west-melton-fire-will-take-possibly-weeks-to-control-christopher-luxon",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Firefighters continue to battle West Melton blaze",
-    "url": "https://www.rnz.co.nz/news/emergency/3361170/firefighters-continue-to-battle-west-melton-blaze",
+    "headline": "Police shoot fugitive dead in exchange of fire near Warkworth",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3364239/police-shoot-fugitive-dead-in-exchange-of-fire-near-warkworth",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Person dies after quad bike crash in Whakatāne",
-    "url": "https://www.rnz.co.nz/news/emergencies_local/3362146/person-dies-after-quad-bike-crash-in-whakatane",
+    "headline": "Supermarket website outages leave shoppers with disabilities struggling to access groceries",
+    "url": "https://www.rnz.co.nz/news/science-and-technology/3364960/supermarket-website-outages-leave-shoppers-with-disabilities-struggling-to-access-groceries",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "RNZ",
     "auto": true
   }
