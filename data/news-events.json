@@ -1,7 +1,37 @@
 [
   {
-    "headline": "Cricket: Fans to the fore as gritty Black Caps sniff history-making win at MCG",
-    "url": "https://www.rnz.co.nz/news/sport/3379700/cricket-fans-to-the-fore-as-gritty-black-caps-sniff-history-making-win-at-mcg",
+    "headline": "MDPV-like substance found in purple pills at North Island festival",
+    "url": "https://www.rnz.co.nz/news/crime-and-justice/3383430/mdpv-like-substance-found-in-purple-pills-at-north-island-festival",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-30",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Inmate shot dead after reported American Samoa prison incident",
+    "url": "https://www.rnz.co.nz/news/pacific/3383331/inmate-shot-dead-after-reported-american-samoa-prison-incident",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-30",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Hundreds of homes evacuated as Hawaii battles large brush fire",
+    "url": "https://www.rnz.co.nz/news/pacific/3383287/hundreds-of-homes-evacuated-as-hawaii-battles-large-brush-fire",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-30",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "The oddest news RNZ covered in 2026",
+    "url": "https://www.rnz.co.nz/news/world/3383205/the-oddest-news-rnz-covered-in-2026",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -10,8 +40,8 @@
     "auto": true
   },
   {
-    "headline": "Live: Black Caps v Australia third test, day 4",
-    "url": "https://www.rnz.co.nz/news/sport/3380907/live-black-caps-v-australia-third-test-day-4",
+    "headline": "Te Waihou Blue Spring walk closes for safety, environmental protection",
+    "url": "https://www.rnz.co.nz/news/environment/3383172/te-waihou-blue-spring-walk-closes-for-safety-environmental-protection",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -20,8 +50,8 @@
     "auto": true
   },
   {
-    "headline": "Rain helps West Melton fire crews",
-    "url": "https://www.rnz.co.nz/news/regional/3382253/rain-helps-west-melton-fire-crews",
+    "headline": "Cuba's NZ ambassador says US claims false, a pretext for invasion",
+    "url": "https://www.rnz.co.nz/news/world/3383161/cuba-s-nz-ambassador-says-us-claims-false-a-pretext-for-invasion",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -30,8 +60,8 @@
     "auto": true
   },
   {
-    "headline": "Salvation Army addiction service in Fiji looks to reach more people",
-    "url": "https://www.rnz.co.nz/news/pacific/3381795/salvation-army-addiction-service-in-fiji-looks-to-reach-more-people",
+    "headline": "Stolen mountain bike worth $15k returned to owners",
+    "url": "https://www.rnz.co.nz/news/regional/3383126/stolen-mountain-bike-worth-15k-returned-to-owners",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -40,8 +70,8 @@
     "auto": true
   },
   {
-    "headline": "Tonga brings in rules for NYE fireworks amid El Niño",
-    "url": "https://www.rnz.co.nz/news/pacific/3381794/tonga-brings-in-rules-for-nye-fireworks-amid-el-nino",
+    "headline": "West Melton fire: 52 buildings red-stickered, appeal for footage",
+    "url": "https://www.rnz.co.nz/news/regional/3383099/west-melton-fire-52-buildings-red-stickered-appeal-for-footage",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -50,52 +80,22 @@
     "auto": true
   },
   {
-    "headline": "NZ 'concerned' by strikes, warns against travel to Cuba",
-    "url": "https://www.rnz.co.nz/news/political/3379277/nz-concerned-by-strikes-warns-against-travel-to-cuba",
-    "tier": "6-info",
+    "headline": "NZ ethnographer and filmmaker works on info flow to combat sorcery violence in PNG",
+    "url": "https://www.rnz.co.nz/news/pacific/3382891/nz-ethnographer-and-filmmaker-works-on-info-flow-to-combat-sorcery-violence-in-png",
+    "tier": "10-flows",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Costs a concern in aftermath of deaths, company says",
-    "url": "https://www.rnz.co.nz/news/business/3381639/costs-a-concern-in-aftermath-of-deaths-company-says",
-    "tier": "6-info",
+    "headline": "Weather: Cloudy skies, thunderstorms and rain for the last days of 2026",
+    "url": "https://www.rnz.co.nz/news/weather/3382952/weather-cloudy-skies-thunderstorms-and-rain-for-the-last-days-of-2026",
+    "tier": "12-parameters",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-28",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Crash closes road south of New Plymouth",
-    "url": "https://www.rnz.co.nz/news/emergencies_local/3381059/crash-closes-road-south-of-new-plymouth",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-28",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Rain brings relief for West Melton firefighters",
-    "url": "https://www.rnz.co.nz/news/regional/3379540/rain-brings-relief-for-west-melton-firefighters",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-28",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Fires, flooding, and faeces: Why are public toilets being destroyed?",
-    "url": "https://www.rnz.co.nz/news/community/3377496/fires-flooding-and-faeces-why-are-public-toilets-being-destroyed",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "source": "RNZ",
     "auto": true
   }
