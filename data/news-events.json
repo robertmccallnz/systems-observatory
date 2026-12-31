@@ -1,7 +1,47 @@
 [
   {
-    "headline": "MDPV-like substance found in purple pills at North Island festival",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3383430/mdpv-like-substance-found-in-purple-pills-at-north-island-festival",
+    "headline": "Pacific excellence and service recognised in NY honours",
+    "url": "https://www.rnz.co.nz/news/pacific/3389123/pacific-excellence-and-service-recognised-in-ny-honours",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-31",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Swimming ban lifts in Lake Taupo after E.coli warning",
+    "url": "https://www.rnz.co.nz/news/environment/3389070/swimming-ban-lifts-in-lake-taupo-after-e-coli-warning",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-31",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Firefighters brace for shifting winds at West Melton",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3388441/firefighters-brace-for-shifting-winds-at-west-melton",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-31",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Turbulent '26 - Pacific Sport year in review",
+    "url": "https://www.rnz.co.nz/news/pacific/3388871/turbulent-26-pacific-sport-year-in-review",
+    "tier": "8-neg-loops",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2026-12-31",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "New Zealand cybersecurity breaches: Tracking the hacks",
+    "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -10,8 +50,8 @@
     "auto": true
   },
   {
-    "headline": "Inmate shot dead after reported American Samoa prison incident",
-    "url": "https://www.rnz.co.nz/news/pacific/3383331/inmate-shot-dead-after-reported-american-samoa-prison-incident",
+    "headline": "Police use of firearms under spotlight after fatal incident at American Samoa prison",
+    "url": "https://www.rnz.co.nz/news/pacific/3388707/police-use-of-firearms-under-spotlight-after-fatal-incident-at-american-samoa-prison",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -20,8 +60,8 @@
     "auto": true
   },
   {
-    "headline": "Hundreds of homes evacuated as Hawaii battles large brush fire",
-    "url": "https://www.rnz.co.nz/news/pacific/3383287/hundreds-of-homes-evacuated-as-hawaii-battles-large-brush-fire",
+    "headline": "NZ military officer recognised for work in PNG credits regional teamwork",
+    "url": "https://www.rnz.co.nz/news/pacific/3387024/nz-military-officer-recognised-for-work-in-png-credits-regional-teamwork",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -30,72 +70,32 @@
     "auto": true
   },
   {
-    "headline": "The oddest news RNZ covered in 2026",
-    "url": "https://www.rnz.co.nz/news/world/3383205/the-oddest-news-rnz-covered-in-2026",
+    "headline": "Police end Erua homicide inquiries, after suspected heart attack",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3388676/police-end-erua-homicide-inquiries-after-suspected-heart-attack",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Te Waihou Blue Spring walk closes for safety, environmental protection",
-    "url": "https://www.rnz.co.nz/news/environment/3383172/te-waihou-blue-spring-walk-closes-for-safety-environmental-protection",
+    "headline": "Kiwi-Samoan tenor Pene Pati adds ONZM to honours cabinet",
+    "url": "https://www.rnz.co.nz/life/people/celebrity/pene-pati-adds-onzm-to-honours-cabinet-it-s-constantly-a-surprise",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Cuba's NZ ambassador says US claims false, a pretext for invasion",
-    "url": "https://www.rnz.co.nz/news/world/3383161/cuba-s-nz-ambassador-says-us-claims-false-a-pretext-for-invasion",
+    "headline": "GirlBoss NZ founder recognised in New Year Honours",
+    "url": "https://www.rnz.co.nz/news/pacific/3387014/girlboss-nz-founder-recognised-in-new-year-honours",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-29",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Stolen mountain bike worth $15k returned to owners",
-    "url": "https://www.rnz.co.nz/news/regional/3383126/stolen-mountain-bike-worth-15k-returned-to-owners",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-29",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "West Melton fire: 52 buildings red-stickered, appeal for footage",
-    "url": "https://www.rnz.co.nz/news/regional/3383099/west-melton-fire-52-buildings-red-stickered-appeal-for-footage",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-29",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "NZ ethnographer and filmmaker works on info flow to combat sorcery violence in PNG",
-    "url": "https://www.rnz.co.nz/news/pacific/3382891/nz-ethnographer-and-filmmaker-works-on-info-flow-to-combat-sorcery-violence-in-png",
-    "tier": "10-flows",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-29",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Weather: Cloudy skies, thunderstorms and rain for the last days of 2026",
-    "url": "https://www.rnz.co.nz/news/weather/3382952/weather-cloudy-skies-thunderstorms-and-rain-for-the-last-days-of-2026",
-    "tier": "12-parameters",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "RNZ",
     "auto": true
   }
