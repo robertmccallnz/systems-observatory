@@ -1,7 +1,27 @@
 [
   {
-    "headline": "Pacific excellence and service recognised in NY honours",
-    "url": "https://www.rnz.co.nz/news/pacific/3389123/pacific-excellence-and-service-recognised-in-ny-honours",
+    "headline": "Crews work on 50 hotspots in West Melton, residents able to go home",
+    "url": "https://www.rnz.co.nz/news/regional/3397383/crews-work-on-50-hotspots-in-west-melton-residents-able-to-go-home",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2027-01-01",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Ask Susan: 2026's most talked-about questions",
+    "url": "https://www.rnz.co.nz/news/business/3397279/ask-susan-2026-s-most-talked-about-questions",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2027-01-01",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Local Government NZ wants stronger punishment for council code of conduct breaches",
+    "url": "https://www.rnz.co.nz/news/community/3397172/local-government-nz-wants-stronger-punishment-for-council-code-of-conduct-breaches",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -10,8 +30,8 @@
     "auto": true
   },
   {
-    "headline": "Swimming ban lifts in Lake Taupo after E.coli warning",
-    "url": "https://www.rnz.co.nz/news/environment/3389070/swimming-ban-lifts-in-lake-taupo-after-e-coli-warning",
+    "headline": "Annual increase in road deaths a reversal of progress, police say",
+    "url": "https://www.rnz.co.nz/news/emergency/3397077/annual-increase-in-road-deaths-a-reversal-of-progress-police-say",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -20,8 +40,8 @@
     "auto": true
   },
   {
-    "headline": "Firefighters brace for shifting winds at West Melton",
-    "url": "https://www.rnz.co.nz/news/emergencies_local/3388441/firefighters-brace-for-shifting-winds-at-west-melton",
+    "headline": "Homicide inquiry launched after teen dies in Wellington CBD",
+    "url": "https://www.rnz.co.nz/news/regional/3396921/homicide-inquiry-launched-after-teen-dies-in-wellington-cbd",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -30,9 +50,9 @@
     "auto": true
   },
   {
-    "headline": "Turbulent '26 - Pacific Sport year in review",
-    "url": "https://www.rnz.co.nz/news/pacific/3388871/turbulent-26-pacific-sport-year-in-review",
-    "tier": "8-neg-loops",
+    "headline": "Busy New Year's Eve for ambulance crews",
+    "url": "https://www.rnz.co.nz/news/emergency/3396592/busy-new-year-s-eve-for-ambulance-crews",
+    "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
     "date": "2026-12-31",
@@ -40,62 +60,42 @@
     "auto": true
   },
   {
-    "headline": "New Zealand cybersecurity breaches: Tracking the hacks",
-    "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
+    "headline": "New Zealand's oldest man dies on Christmas Day at 108",
+    "url": "https://www.rnz.co.nz/news/community/3396766/new-zealand-s-oldest-man-dies-on-christmas-day-at-108",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Police use of firearms under spotlight after fatal incident at American Samoa prison",
-    "url": "https://www.rnz.co.nz/news/pacific/3388707/police-use-of-firearms-under-spotlight-after-fatal-incident-at-american-samoa-prison",
+    "headline": "Homicide investigation launched after death in Ōpōtiki",
+    "url": "https://www.rnz.co.nz/news/regional/3396143/homicide-investigation-launched-after-death-in-opotiki",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "NZ military officer recognised for work in PNG credits regional teamwork",
-    "url": "https://www.rnz.co.nz/news/pacific/3387024/nz-military-officer-recognised-for-work-in-png-credits-regional-teamwork",
+    "headline": "New Zealanders welcome 2027 with New Year celebrations",
+    "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Police end Erua homicide inquiries, after suspected heart attack",
-    "url": "https://www.rnz.co.nz/news/emergencies_local/3388676/police-end-erua-homicide-inquiries-after-suspected-heart-attack",
+    "headline": "Waitaki District Council questions reliability of own water testing system after E. coli readings",
+    "url": "https://www.rnz.co.nz/news/regions_otago/3394932/waitaki-district-council-questions-reliability-of-own-water-testing-system-after-e-coli-readings",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-30",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Kiwi-Samoan tenor Pene Pati adds ONZM to honours cabinet",
-    "url": "https://www.rnz.co.nz/life/people/celebrity/pene-pati-adds-onzm-to-honours-cabinet-it-s-constantly-a-surprise",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-30",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "GirlBoss NZ founder recognised in New Year Honours",
-    "url": "https://www.rnz.co.nz/news/pacific/3387014/girlboss-nz-founder-recognised-in-new-year-honours",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "source": "RNZ",
     "auto": true
   }

@@ -1,11 +1,16 @@
 {
-  "generated": "2026-12-31T00:54:21.625682Z",
+  "generated": "2027-01-01T01:13:41.461512Z",
   "current": {
-    "month": "2026-12",
-    "md": "state-of-the-system-2026-12.md",
+    "month": "2027-01",
+    "md": "state-of-the-system-2027-01.md",
     "pdf": null
   },
   "reports": [
+    {
+      "month": "2027-01",
+      "md": "state-of-the-system-2027-01.md",
+      "pdf": null
+    },
     {
       "month": "2026-12",
       "md": "state-of-the-system-2026-12.md",
