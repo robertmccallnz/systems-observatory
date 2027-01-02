@@ -1,7 +1,17 @@
 [
   {
-    "headline": "Crews work on 50 hotspots in West Melton, residents able to go home",
-    "url": "https://www.rnz.co.nz/news/regional/3397383/crews-work-on-50-hotspots-in-west-melton-residents-able-to-go-home",
+    "headline": "Fisherman swept off Ninety Mile Beach rocks found dead",
+    "url": "https://www.rnz.co.nz/news/regional/3403851/fisherman-swept-off-ninety-mile-beach-rocks-found-dead",
+    "tier": "6-info",
+    "impact": "ambiguous",
+    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
+    "date": "2027-01-02",
+    "source": "RNZ",
+    "auto": true
+  },
+  {
+    "headline": "Rain brings relief for West Melton after 10 days of firefighting",
+    "url": "https://www.rnz.co.nz/news/regional/3402782/rain-brings-relief-for-west-melton-after-10-days-of-firefighting",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -10,8 +20,8 @@
     "auto": true
   },
   {
-    "headline": "Ask Susan: 2026's most talked-about questions",
-    "url": "https://www.rnz.co.nz/news/business/3397279/ask-susan-2026-s-most-talked-about-questions",
+    "headline": "Weather: Holidaymakers brace for worst, with heavy rain, thunderstorms forecast",
+    "url": "https://www.rnz.co.nz/news/weather/3402302/weather-holidaymakers-brace-for-worst-with-heavy-rain-thunderstorms-forecast",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
@@ -20,82 +30,72 @@
     "auto": true
   },
   {
-    "headline": "Local Government NZ wants stronger punishment for council code of conduct breaches",
-    "url": "https://www.rnz.co.nz/news/community/3397172/local-government-nz-wants-stronger-punishment-for-council-code-of-conduct-breaches",
+    "headline": "Hamilton police appeal for help finding girl",
+    "url": "https://www.rnz.co.nz/news/regional/3401938/hamilton-police-appeal-for-help-finding-girl",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Annual increase in road deaths a reversal of progress, police say",
-    "url": "https://www.rnz.co.nz/news/emergency/3397077/annual-increase-in-road-deaths-a-reversal-of-progress-police-say",
+    "headline": "The new MPs in town: Opportunity's Daniel Eb",
+    "url": "https://www.rnz.co.nz/news/political/3373089/the-new-mps-in-town-opportunity-s-daniel-eb",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Homicide inquiry launched after teen dies in Wellington CBD",
-    "url": "https://www.rnz.co.nz/news/regional/3396921/homicide-inquiry-launched-after-teen-dies-in-wellington-cbd",
+    "headline": "Why are so many marae red?",
+    "url": "https://www.rnz.co.nz/news/te-manu-korihi/3354255/why-are-so-many-marae-red",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Busy New Year's Eve for ambulance crews",
-    "url": "https://www.rnz.co.nz/news/emergency/3396592/busy-new-year-s-eve-for-ambulance-crews",
+    "headline": "Overpaid fines in the millions of dollars",
+    "url": "https://www.rnz.co.nz/news/crime-and-justice/3397172/overpaid-fines-in-the-millions-of-dollars",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "New Zealand's oldest man dies on Christmas Day at 108",
-    "url": "https://www.rnz.co.nz/news/community/3396766/new-zealand-s-oldest-man-dies-on-christmas-day-at-108",
+    "headline": "Fires in Dunedin and rural Waikato",
+    "url": "https://www.rnz.co.nz/news/regional/3401725/fires-in-dunedin-and-rural-waikato",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "Homicide investigation launched after death in Ōpōtiki",
-    "url": "https://www.rnz.co.nz/news/regional/3396143/homicide-investigation-launched-after-death-in-opotiki",
+    "headline": "Pair to appear in court over Ōpōtiki death",
+    "url": "https://www.rnz.co.nz/news/regional/3401698/pair-to-appear-in-court-over-opotiki-death",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "RNZ",
     "auto": true
   },
   {
-    "headline": "New Zealanders welcome 2027 with New Year celebrations",
-    "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
+    "headline": "'A really good day' as West Melton residents return home",
+    "url": "https://www.rnz.co.nz/news/regional/3401686/a-really-good-day-as-west-melton-residents-return-home",
     "tier": "6-info",
     "impact": "ambiguous",
     "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-31",
-    "source": "RNZ",
-    "auto": true
-  },
-  {
-    "headline": "Waitaki District Council questions reliability of own water testing system after E. coli readings",
-    "url": "https://www.rnz.co.nz/news/regions_otago/3394932/waitaki-district-council-questions-reliability-of-own-water-testing-system-after-e-coli-readings",
-    "tier": "6-info",
-    "impact": "ambiguous",
-    "reasoning": "Auto-mapped via keyword analysis — verify and correct via the annotation form below.",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "RNZ",
     "auto": true
   }
